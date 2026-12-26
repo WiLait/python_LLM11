@@ -1,0 +1,19 @@
+ЛР 11  |  python main.py --check
+test_budgets (test_agent.Tests.test_budgets) ... ok
+test_denials (test_agent.Tests.test_denials) ... ok
+test_positive (test_agent.Tests.test_positive) ... ok
+test_untrusted (test_agent.Tests.test_untrusted) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.031s
+
+OK
+
+Проверка по сохранённым файлам
+demo решено 10 из 10
+two решено 18 из 30
+six решено 24 из 30
+1 get_incident {"incident_id": "INC-101"}
+2 lookup_ip {"ip": "203.0.113.42"}
+3 search_knowledge_base {"query": "уровень инцидента high"}
+Статус: completed Раундов: 4
